@@ -1,0 +1,24 @@
+{
+  "name": "day-1",
+  "version": "1.0.0",
+  "description": "Day 1 Practice Node Setup",
+  "homepage": "https://github.com/Meetpatel0264/Node-Practice#readme",
+  "bugs": {
+    "url": "https://github.com/Meetpatel0264/Node-Practice/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Meetpatel0264/Node-Practice.git"
+  },
+  "license": "ISC",
+  "author": "Meet Patel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        nav{
+            background:#222;
+            padding:15px 50px;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo{
+            color:#fff;
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .menu a{
+            color:#fff;
+            text-decoration:none;
+            margin-left:20px;
+        }
+
+        .container{
+            max-width:1000px;
+            margin:80px auto;
+            background:#fff;
+            padding:40px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,.1);
+        }
+
+        h1{
+            margin-bottom:20px;
+        }
+
+        p{
+            line-height:1.8;
+            color:#555;
+        }
+
+        .btn{
+            padding: 10px;
+            background-color: cadetblue;
+            transition: all 0.3s linear;
+        }
+        .btn:hover{
+            background-color: black;
+        }
+        .btn a{
+            text-decoration: none;
+            color: black;
+        }
+        
+        .btn:hover a{
+            transition: all 0.3s linear;
+            color: rgb(255, 255, 255);
+
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">Meet Patel</div>
+    <div class="menu">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+    </div>
+</nav>
+
+<div class="container">
+    <h1>About Me</h1>
+    <p>
+        Hello! My name is Meet Patel. I am a Frontend Developer passionate
+        about building responsive and modern web applications using HTML,
+        CSS, JavaScript, React.js and Node.js.
+    </p>
+    <br><br><br><br>
+    <button class="btn">
+        <a href="./contact">Let's Together</a>
+    </button>
+</div>
+
+</body>
+</html>
